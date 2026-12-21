@@ -1,0 +1,26 @@
+{
+  "name": "nineteen-names",
+  "version": "1.0.0",
+  "description": "A circular order test for Linear A tablets by Zeel Patel",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node verify.mjs"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "prettier": "^3.10.3"
+  },
+  "private": true
+}

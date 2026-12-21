@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="A test of a proposed circuit of 19 labels on Bronze Age tablets. Trace the entries and see what happens when one is put back."
+    />
+    <title>The nineteen names · Zeel Patel</title>
+    <style>
+      /*THEME*/
+    </style>
+  </head>
+  <body class="bg-[#f6f2e9] text-[#202b29] font-sans antialiased selection:bg-[#ffd9be]">
+    <header
+      class="mx-auto flex w-[90%] max-w-[1240px] items-center justify-between gap-3 border-b border-[#c2bdb2] py-5 text-sm"
+    >
+      <div class="flex items-center gap-3 font-semibold">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" stroke="#a63712" stroke-width="1.5" fill="none" />
+          <g fill="#a63712">
+            <circle cx="12" cy="3" r="2.5" />
+            <circle cx="4.2" cy="16.5" r="2.5" />
+            <circle cx="19.8" cy="16.5" r="2.5" />
+            <circle cx="12" cy="12" r="2" />
+          </g></svg
+        >Zeel Patel
+      </div>
+      <nav class="flex gap-5 font-medium">
+        <a href="#result" class="hover:underline underline-offset-4">Results</a
+        ><a href="#proof" class="hover:underline underline-offset-4">Evidence ↓</a>
+      </nav>
+    </header>
+    <main>
+      <section
+        class="mx-auto grid w-[90%] max-w-[1240px] items-center gap-8 pt-8 pb-12 lg:grid-cols-[.93fr_1.07fr] lg:gap-14 lg:py-14"
+      >
+        <div>
+          <p class="font-mono text-xs tracking-[.12em] uppercase text-[#913611]">
+            Linear A &nbsp; / &nbsp; Bronze Age Crete
+          </p>
+          <h1
+            class="my-5 font-serif text-[clamp(4rem,7.7vw,7.5rem)] leading-[.92] tracking-[-.035em]"
+          >
+            The nineteen<br /><em>names.</em>
+          </h1>
+          <p class="max-w-[470px] text-[18px] leading-[1.52] text-[#3a4641]">
+            Did Minoan scribes follow a route? Two scholars proposed a circuit of 19 labels found
+            on clay tablets. I tested how many ways those labels could fit around a circle.
+          </p>
+          <div class="mt-8 flex items-center gap-2 font-mono text-xs uppercase tracking-[.08em]">
+            <span class="text-[#96310c]">01</span> <span>Choose a circle</span>
+          </div>
+          <div
+            class="mt-3 grid grid-cols-2 sm:grid-cols-4 gap-1.5 sm:gap-2"
+            role="group"
+            aria-label="Choose an arrangement"
+          >
+            <button aria-pressed="true" class="choice" data-set="0">Published</button>
+            <button aria-pressed="false" class="choice" data-set="1">Reshuffle</button>
+            <button aria-pressed="false" class="choice" data-set="2">Restore 16</button>
+            <button aria-pressed="false" class="choice" data-set="3">Free direction</button>
+          </div>
+          <div
+            class="mt-4 min-h-[78px] text-[15px] leading-[1.5] text-[#394540]"
+            aria-live="polite"
+            id="scenario"
+          ></div>
+          <div class="mt-4 flex items-center gap-2 font-mono text-xs uppercase tracking-[.08em]">
+            <span class="text-[#96310c]">02</span><label for="face">Trace a tablet face</label>
+          </div>
+          <div class="mt-3 flex gap-2">
+            <select
+              id="face"
+              class="h-12 min-w-0 grow cursor-pointer rounded border border-[#948d7e] px-3 text-base font-medium"
+            ></select>
+            <button
+              id="next"
+              class="min-h-12 cursor-pointer rounded border border-[#948d7e] px-4 font-medium hover:bg-[#eae6dd] active:scale-[.97]"
+              aria-label="Show next tablet"
+            >
+              Next →
+            </button>
+          </div>
+        </div>
+        <figure class="relative min-w-0 rounded-xl bg-[#122e2d] p-3 text-[#f6f2e9] sm:p-6">
+          <div
+            class="flex items-center justify-between font-mono text-[11px] tracking-[.09em] uppercase text-[#cedecc]"
+          >
+            <span id="plate"></span><span id="direction"></span>
+          </div>
+          <svg
+            viewBox="0 0 540 526"
+            class="mx-auto block w-full max-w-[580px] overflow-visible"
+            id="dial"
+            role="img"
+            aria-labelledby="dialTitle"
+          ></svg>
+          <figcaption aria-live="polite" class="border-t border-white/20 pt-4">
+            <div id="sequence" class="font-mono text-[13px] leading-6 text-[#ffd3ae]"></div>
+            <p id="names" class="mt-2 min-h-10 text-sm text-[#d2e1d9]"></p>
+          </figcaption>
+        </figure>
+      </section>
+      <noscript
+        ><p>
+          This interactive figure needs JavaScript. All counts and sources are available below.
+        </p></noscript
+      >
+      <section id="result" class="border-y border-[#c6c0b4] bg-[#eee9de]">
+        <div class="mx-auto w-[90%] max-w-[1120px] py-16 lg:py-24">
+          <p class="font-mono text-xs uppercase tracking-widest text-[#913611]">The count</p>
+          <h2
+            class="mt-4 max-w-[920px] text-balance font-serif text-5xl leading-[1.05] tracking-[-.02em] md:text-7xl"
+          >
+            One circle wins by three skips.<br /><em>Change one rule and it ties.</em>
+          </h2>
+          <div class="mt-9 grid gap-10 lg:grid-cols-2 lg:gap-16">
+            <div class="space-y-5 text-[17px] leading-relaxed">
+              <p>
+                In 2020, Brent Davis and Miguel Valério proposed a circular order. The labels
+                might refer to people, groups or places. They could appear in either direction,
+                with other entries in between.
+              </p>
+              <p>
+                Holding each face to the direction used in their table leaves
+                <strong>2,317,926</strong> ways to arrange all 19 labels. Each fits the selected
+                sequences. To choose between them, I counted how many labels a scribe would pass
+                over between entries. Moving from 6 to 13, for example, skips six.
+              </p>
+              <p>
+                The published order skips <strong>41</strong> labels in total. Its closest rival
+                skips 44. But four rows have just two labels. Let each of those take the shorter
+                way around and <strong>three circles tie</strong>. Even swapping neighbors 18 and
+                19 works.
+              </p>
+              <p>
+                Let every face choose its own direction and a different circle wins with
+                <strong>33 skips</strong>. It breaks the apparent continuity between the two sides
+                of HT 85. That is a reason to take the physical tablet seriously when choosing a
+                model.
+              </p>
+              <p>
+                If the six founding lists form a single chain, with only the crossing from 19 back
+                to 1 allowed to wrap around, the published circle is forced. The choice of where
+                to start matters.
+              </p>
+              <p>
+                This tests the order of transcribed labels. No translation, ancient itinerary or
+                physical distance follows from the result.
+              </p>
+            </div>
+            <div>
+              <h3 class="mb-4 font-medium">How many arrangements survive?</h3>
+              <ol class="divide-y divide-[#cdc5b6] border-y border-[#b4aa98] text-[15px]">
+                <li class="line">
+                  <span>Let each face go either way</span><strong>4,675,890</strong>
+                </li>
+                <li class="line">
+                  <span>Keep the published directions</span><strong>2,317,926</strong>
+                </li>
+                <li class="line">
+                  <span>Also read HT 85a and b as one list</span><strong>680</strong>
+                </li>
+                <li class="line">
+                  <span>Require all 13 to be consecutive</span><strong>10</strong>
+                </li>
+                <li class="line">
+                  <span>Keep the five HT 9a labels together too</span><strong>1</strong>
+                </li>
+              </ol>
+              <p class="mt-4 text-sm leading-relaxed text-[#4c564e]">
+                Each line adds a condition. Starting at a different point or turning the entire
+                ring over counts as the same arrangement. The final three conditions test what a
+                continuous journey would imply.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="mx-auto grid w-[90%] max-w-[1120px] gap-8 py-16 lg:grid-cols-[1fr_1.1fr] lg:gap-20 lg:py-24"
+      >
+        <div>
+          <p class="font-mono text-xs tracking-widest text-[#913611] uppercase">
+            Tablet HT 122a &nbsp; / &nbsp; Line 5
+          </p>
+          <h2 class="mt-4 font-serif text-5xl leading-none tracking-[-.02em] md:text-7xl">
+            The entry<br />they left out.
+          </h2>
+          <p class="mt-6 mb-3 font-mono text-xs uppercase tracking-wider">
+            Selected labels in tablet order
+          </p>
+          <p class="font-mono text-xl sm:text-2xl">
+            3 4 6 13 <mark class="rounded bg-[#f9c49d] px-1">16</mark> 14
+            <s class="text-[#74594b]">19</s> 15 19 1
+          </p>
+        </div>
+        <div class="space-y-5 text-[17px] leading-relaxed">
+          <p>
+            On the clay, label 16 comes <em>before</em> 14. The published table sets it aside,
+            along with the first of two 19s. Both choices are documented in note 18. A third
+            omission is an insertion on a different tablet.
+          </p>
+          <p>
+            Put 16 back and leave the duplicate aside. The published route now needs more than one
+            lap. Only <strong>21,096</strong> circles still fit the fixed directions. The one with
+            the fewest skips moves labels 16, 17 and 18 ahead of 14 and 15.
+          </p>
+          <p>
+            Keep both 19s as separate visits and a strict single pass fails. A repeated
+            transaction or a new accounting section could explain why. This is where a fresh
+            reading of the tablet would matter most.
+          </p>
+          <a class="link" href="https://lineara.xyz/papers/GORILA-Vol1.pdf#page=243"
+            >See the published tablet drawing ↗</a
+          >
+        </div>
+      </section>
+      <section id="proof" class="bg-[#122e2d] text-[#f8f3eb]">
+        <div class="mx-auto w-[90%] max-w-[1120px] py-16">
+          <h2 class="font-serif text-5xl">Check the work</h2>
+          <p class="mt-4 max-w-[750px] leading-relaxed text-[#cfdbd4]">
+            Two independent counting programs agree. Table 8 selects 55 of the 58 entries. The
+            spelling equivalents and the label numbers come from the paper. The skip score is my
+            own. The test allows a return to the first label on two faces. Neither return
+            contributes to the skip totals. The comparisons reuse known inscriptions.
+          </p>
+          <div class="my-6 flex flex-wrap gap-5 font-medium">
+            <a class="link" href="study.zip">Download the study ↓</a
+            ><a
+              class="link"
+              href="https://github.com/Kapersky1337/nineteen-names/blob/main/study/README.md"
+              >Read the methods ↗</a
+            ><a class="link" href="study/results.json">Counts and alternatives ↗</a
+            ><a class="link" href="https://doi.org/10.2307/j.ctv1q26kwq.9">Original chapter ↗</a
+            ><a
+              class="link"
+              href="https://www.academia.edu/44643375/2020_Names_and_designations_of_people_in_Linear_A_A_contextual_study_of_tablets_HT_85_and_117"
+              >Author copy ↗</a
+            >
+          </div>
+          <p class="border-t border-white/20 pt-5 text-sm text-[#c5d4cc]">
+            Zeel Patel · 21 December 2026 · Independent research note · Haghia Triada, Crete
+          </p>
+        </div>
+      </section>
+    </main>
+    <script>
+      /*SCRIPT*/
+    </script>
+  </body>
+</html>
