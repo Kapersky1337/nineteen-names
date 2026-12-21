@@ -273,14 +273,35 @@
           >
         </div>
       </section>
+      <section id="revisits" class="border-t border-black/20 mx-auto grid w-[90%] max-w-[1120px] gap-8 py-16 lg:grid-cols-[1fr_1.1fr] lg:gap-20 lg:py-24">
+        <div>
+          <p class="font-mono text-xs tracking-widest text-[#913611] uppercase">A second test &nbsp; / &nbsp; All 58 entries</p>
+          <h2 class="mt-4 font-serif text-5xl leading-none tracking-[-.02em] md:text-7xl">One skip decides it.</h2>
+          <p class="mt-5 text-[17px] leading-relaxed">I put back all three omitted entries and let each list go around as often as needed. With the directions fixed, the published order still wins. The next circle moves 10 and 11 just after 2, then puts 9 at the very end.</p>
+          <p class="mt-4 text-[17px] leading-relaxed">That rival saves 17 skips on three lists but spends 18 more on the two faces of HT 85. The winner depends on how much that single tablet counts.</p>
+        </div>
+        <div class="min-w-0 self-center">
+          <div class="bg-[#e8e3d7] rounded-lg p-5 sm:p-8">
+            <p class="font-mono text-xs uppercase tracking-widest">Total weighted skips · lower wins</p>
+            <div class="mt-5 grid grid-cols-2 gap-4">
+              <div><p>Published</p><p class="font-serif text-6xl">111</p></div>
+              <div><p>Rival</p><p class="font-serif text-6xl text-[#8d3112]" id="rival">112</p></div>
+            </div>
+            <label for="weight" class="mt-6 flex items-center justify-between gap-2 border-t border-black/20 pt-4 font-medium">Weight of HT 85 <span class="font-mono" id="fraction">18 / 18</span></label>
+            <input type="range" min="15" max="18" step="1" value="18" id="weight" class="mt-2 h-9 w-full accent-[#913611]"/>
+            <p class="mt-2 min-h-12" id="winner" aria-live="polite">The published circle wins by one. Move the slider one step to the left.</p>
+          </div>
+          <p class="mt-5 text-sm leading-relaxed">The slider compares these two circles. At 17/18 they tie for the overall minimum. I have no historical reason to prefer that weight. This test includes the two return trips, adding 34 to both totals. <a class="link" href="https://github.com/Kapersky1337/nineteen-names/tree/main/study/revisits">Check all three readings ↗</a></p>
+        </div>
+      </section>
       <section id="proof" class="bg-[#122e2d] text-[#f8f3eb]">
         <div class="mx-auto w-[90%] max-w-[1120px] py-16">
           <h2 class="font-serif text-5xl">Check the work</h2>
           <p class="mt-4 max-w-[750px] leading-relaxed text-[#cfdbd4]">
             Two independent counting programs agree. Table 8 selects 55 of the 58 entries. The
             spelling equivalents and the label numbers come from the paper. The skip score is my
-            own. The test allows a return to the first label on two faces. Neither return
-            contributes to the skip totals. The comparisons reuse known inscriptions.
+            own. The first test allows a return to the first label on two faces. Neither return
+            contributes to the single-pass totals. The comparisons reuse known inscriptions.
           </p>
           <div class="my-6 flex flex-wrap gap-5 font-medium">
             <a class="link" href="study.zip">Download the study ↓</a

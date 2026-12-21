@@ -44,6 +44,10 @@ The inputs are 55 of 58 occurrences in the paper’s note 18. The numbers are th
 
 The counts are retrospective and conditional. The later rows had already been studied in the literature, including [Facchetti, 1996](https://www.academia.edu/1239973/Comparable_Name_Lists_in_Linear_A_Giulio_Facchetti_). They are not a blind prediction set. The total number of unconstrained circles is 18! / 2. Dividing counts by that number would not give the probability of a historical route.
 
+## Allowing multiple laps
+
+[An additional experiment](revisits/README.md) scores every transition and permits revisits. Its independent programs agree on the margin under all three transcriptions. The model is different, so the scores are shown separately.
+
 ## How to reproduce
 
 Run in this folder using Python 3.10 or later and a C++17 compiler. No network downloads or Python packages are needed.

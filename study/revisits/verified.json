@@ -1,0 +1,1841 @@
+{
+ "edited-0": {
+  "cost": 75,
+  "count": 1,
+  "nodes": 27373,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  ],
+  "reversed_pairs": [],
+  "natural_cost": 75,
+  "natural_optimal": true
+ },
+ "edited-1": {
+  "cost": 78,
+  "count": 1,
+  "nodes": 41245,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a"
+  ],
+  "natural_cost": 92,
+  "natural_optimal": false
+ },
+ "edited-2": {
+  "cost": 75,
+  "count": 1,
+  "nodes": 36659,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a"
+  ],
+  "natural_cost": 92,
+  "natural_optimal": false
+ },
+ "edited-3": {
+  "cost": 78,
+  "count": 1,
+  "nodes": 54061,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a"
+  ],
+  "natural_cost": 109,
+  "natural_optimal": false
+ },
+ "edited-4": {
+  "cost": 86,
+  "count": 1,
+  "nodes": 27648,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  ],
+  "reversed_pairs": [
+   "HT122b"
+  ],
+  "natural_cost": 86,
+  "natural_optimal": true
+ },
+ "edited-5": {
+  "cost": 87,
+  "count": 1,
+  "nodes": 30546,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT122b"
+  ],
+  "natural_cost": 103,
+  "natural_optimal": false
+ },
+ "edited-6": {
+  "cost": 86,
+  "count": 1,
+  "nodes": 37103,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a",
+   "HT122b"
+  ],
+  "natural_cost": 103,
+  "natural_optimal": false
+ },
+ "edited-7": {
+  "cost": 87,
+  "count": 1,
+  "nodes": 40374,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a",
+   "HT122b"
+  ],
+  "natural_cost": 120,
+  "natural_optimal": false
+ },
+ "edited-8": {
+  "cost": 75,
+  "count": 2,
+  "nodes": 39186,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ],
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    13,
+    8,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "PH31a"
+  ],
+  "natural_cost": 80,
+  "natural_optimal": false
+ },
+ "edited-9": {
+  "cost": 78,
+  "count": 1,
+  "nodes": 56949,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "PH31a"
+  ],
+  "natural_cost": 97,
+  "natural_optimal": false
+ },
+ "edited-10": {
+  "cost": 77,
+  "count": 2,
+  "nodes": 70900,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ],
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    13,
+    8,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a",
+   "PH31a"
+  ],
+  "natural_cost": 97,
+  "natural_optimal": false
+ },
+ "edited-11": {
+  "cost": 80,
+  "count": 1,
+  "nodes": 100484,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a",
+   "PH31a"
+  ],
+  "natural_cost": 114,
+  "natural_optimal": false
+ },
+ "edited-12": {
+  "cost": 85,
+  "count": 1,
+  "nodes": 33955,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    7,
+    8,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 91,
+  "natural_optimal": false
+ },
+ "edited-13": {
+  "cost": 86,
+  "count": 1,
+  "nodes": 36949,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    8,
+    7,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 108,
+  "natural_optimal": false
+ },
+ "edited-14": {
+  "cost": 87,
+  "count": 1,
+  "nodes": 64310,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    7,
+    8,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a",
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 108,
+  "natural_optimal": false
+ },
+ "edited-15": {
+  "cost": 88,
+  "count": 1,
+  "nodes": 68405,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    8,
+    7,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a",
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 125,
+  "natural_optimal": false
+ },
+ "restored-0": {
+  "cost": 111,
+  "count": 1,
+  "nodes": 300083,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  ],
+  "reversed_pairs": [],
+  "natural_cost": 111,
+  "natural_optimal": true
+ },
+ "restored-1": {
+  "cost": 114,
+  "count": 1,
+  "nodes": 425326,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a"
+  ],
+  "natural_cost": 128,
+  "natural_optimal": false
+ },
+ "restored-2": {
+  "cost": 111,
+  "count": 1,
+  "nodes": 377606,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a"
+  ],
+  "natural_cost": 128,
+  "natural_optimal": false
+ },
+ "restored-3": {
+  "cost": 114,
+  "count": 1,
+  "nodes": 527746,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a"
+  ],
+  "natural_cost": 145,
+  "natural_optimal": false
+ },
+ "restored-4": {
+  "cost": 122,
+  "count": 1,
+  "nodes": 436105,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  ],
+  "reversed_pairs": [
+   "HT122b"
+  ],
+  "natural_cost": 122,
+  "natural_optimal": true
+ },
+ "restored-5": {
+  "cost": 123,
+  "count": 1,
+  "nodes": 458896,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT122b"
+  ],
+  "natural_cost": 139,
+  "natural_optimal": false
+ },
+ "restored-6": {
+  "cost": 122,
+  "count": 1,
+  "nodes": 539389,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a",
+   "HT122b"
+  ],
+  "natural_cost": 139,
+  "natural_optimal": false
+ },
+ "restored-7": {
+  "cost": 123,
+  "count": 1,
+  "nodes": 576774,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a",
+   "HT122b"
+  ],
+  "natural_cost": 156,
+  "natural_optimal": false
+ },
+ "restored-8": {
+  "cost": 111,
+  "count": 2,
+  "nodes": 411192,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ],
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    13,
+    8,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "PH31a"
+  ],
+  "natural_cost": 116,
+  "natural_optimal": false
+ },
+ "restored-9": {
+  "cost": 114,
+  "count": 1,
+  "nodes": 581224,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "PH31a"
+  ],
+  "natural_cost": 133,
+  "natural_optimal": false
+ },
+ "restored-10": {
+  "cost": 113,
+  "count": 2,
+  "nodes": 717816,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ],
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    13,
+    8,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a",
+   "PH31a"
+  ],
+  "natural_cost": 133,
+  "natural_optimal": false
+ },
+ "restored-11": {
+  "cost": 116,
+  "count": 1,
+  "nodes": 994280,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a",
+   "PH31a"
+  ],
+  "natural_cost": 150,
+  "natural_optimal": false
+ },
+ "restored-12": {
+  "cost": 121,
+  "count": 1,
+  "nodes": 481682,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    7,
+    8,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 127,
+  "natural_optimal": false
+ },
+ "restored-13": {
+  "cost": 122,
+  "count": 1,
+  "nodes": 512426,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    8,
+    7,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 144,
+  "natural_optimal": false
+ },
+ "restored-14": {
+  "cost": 123,
+  "count": 1,
+  "nodes": 844738,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    7,
+    8,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a",
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 144,
+  "natural_optimal": false
+ },
+ "restored-15": {
+  "cost": 124,
+  "count": 1,
+  "nodes": 910772,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    8,
+    7,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a",
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 161,
+  "natural_optimal": false
+ },
+ "alternative-0": {
+  "cost": 125,
+  "count": 1,
+  "nodes": 301655,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  ],
+  "reversed_pairs": [],
+  "natural_cost": 125,
+  "natural_optimal": true
+ },
+ "alternative-1": {
+  "cost": 127,
+  "count": 1,
+  "nodes": 361429,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a"
+  ],
+  "natural_cost": 142,
+  "natural_optimal": false
+ },
+ "alternative-2": {
+  "cost": 125,
+  "count": 1,
+  "nodes": 378524,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a"
+  ],
+  "natural_cost": 142,
+  "natural_optimal": false
+ },
+ "alternative-3": {
+  "cost": 127,
+  "count": 1,
+  "nodes": 456568,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a"
+  ],
+  "natural_cost": 159,
+  "natural_optimal": false
+ },
+ "alternative-4": {
+  "cost": 134,
+  "count": 1,
+  "nodes": 1157408,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    10,
+    11,
+    4,
+    5,
+    6,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    7,
+    8,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT122b"
+  ],
+  "natural_cost": 136,
+  "natural_optimal": false
+ },
+ "alternative-5": {
+  "cost": 134,
+  "count": 1,
+  "nodes": 1137848,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    10,
+    11,
+    4,
+    5,
+    6,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    8,
+    7,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT122b"
+  ],
+  "natural_cost": 153,
+  "natural_optimal": false
+ },
+ "alternative-6": {
+  "cost": 134,
+  "count": 1,
+  "nodes": 1345985,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    10,
+    11,
+    4,
+    5,
+    6,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    7,
+    8,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a",
+   "HT122b"
+  ],
+  "natural_cost": 153,
+  "natural_optimal": false
+ },
+ "alternative-7": {
+  "cost": 134,
+  "count": 1,
+  "nodes": 1307220,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    10,
+    11,
+    4,
+    5,
+    6,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    8,
+    7,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a",
+   "HT122b"
+  ],
+  "natural_cost": 170,
+  "natural_optimal": false
+ },
+ "alternative-8": {
+  "cost": 125,
+  "count": 3,
+  "nodes": 412731,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ],
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    13,
+    8,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ],
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    7,
+    8,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "PH31a"
+  ],
+  "natural_cost": 130,
+  "natural_optimal": false
+ },
+ "alternative-9": {
+  "cost": 127,
+  "count": 2,
+  "nodes": 502930,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ],
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    8,
+    7,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "PH31a"
+  ],
+  "natural_cost": 147,
+  "natural_optimal": false
+ },
+ "alternative-10": {
+  "cost": 127,
+  "count": 3,
+  "nodes": 723733,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ],
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    7,
+    13,
+    8,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ],
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    7,
+    8,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a",
+   "PH31a"
+  ],
+  "natural_cost": 147,
+  "natural_optimal": false
+ },
+ "alternative-11": {
+  "cost": 129,
+  "count": 2,
+  "nodes": 881825,
+  "rings": [
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    8,
+    7,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ],
+   [
+    1,
+    2,
+    10,
+    11,
+    12,
+    3,
+    4,
+    5,
+    6,
+    13,
+    8,
+    7,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a",
+   "PH31a"
+  ],
+  "natural_cost": 164,
+  "natural_optimal": false
+ },
+ "alternative-12": {
+  "cost": 133,
+  "count": 1,
+  "nodes": 1136473,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12,
+    4,
+    5,
+    6,
+    13,
+    7,
+    8,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 141,
+  "natural_optimal": false
+ },
+ "alternative-13": {
+  "cost": 133,
+  "count": 1,
+  "nodes": 1097428,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12,
+    4,
+    5,
+    6,
+    13,
+    8,
+    7,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 158,
+  "natural_optimal": false
+ },
+ "alternative-14": {
+  "cost": 135,
+  "count": 1,
+  "nodes": 1894551,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12,
+    4,
+    5,
+    6,
+    13,
+    7,
+    8,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT49a",
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 158,
+  "natural_optimal": false
+ },
+ "alternative-15": {
+  "cost": 135,
+  "count": 1,
+  "nodes": 1832378,
+  "rings": [
+   [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12,
+    4,
+    5,
+    6,
+    13,
+    8,
+    7,
+    14,
+    15,
+    16,
+    17,
+    19,
+    18,
+    9
+   ]
+  ],
+  "reversed_pairs": [
+   "HT7a",
+   "HT49a",
+   "HT122b",
+   "PH31a"
+  ],
+  "natural_cost": 175,
+  "natural_optimal": false
+ }
+}

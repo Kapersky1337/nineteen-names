@@ -22,3 +22,7 @@ npm test
 ```
 
 Original analysis, software and figure by Zeel Patel. The data are numerical projections of published inscriptions. Transcription choices and prior work are credited in the study. The site includes no photographs or scanned editions. Font copyright and license notices for DM Sans, Instrument Serif and IBM Plex Mono are embedded in index.html.
+
+## A separate test with all 58 entries
+
+[Change the weight of HT 85](https://kapersky1337.github.io/nineteen-names/#revisits) or [reproduce both exact searches](study/revisits/README.md). If repeat visits are allowed, the published circle wins by a single skip. The same runner-up comes second under three different readings. Counting one repeated sequence on HT 9 only once overturns the result with all 58 entries.

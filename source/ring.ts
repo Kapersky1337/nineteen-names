@@ -232,3 +232,18 @@ element("swapped").onclick = () => {
 };
 lock.onchange = showSwap;
 showSwap();
+
+const weight = element<HTMLInputElement>("weight");
+weight.oninput = () => {
+  const units = weight.valueAsNumber;
+  const margin = units - 17;
+  element("fraction").textContent = units + " / 18";
+  element("rival").textContent = String(111 + margin);
+  weight.setAttribute("aria-valuetext", units + " eighteenths");
+  element("winner").textContent =
+    margin === 0
+      ? "Both circles tie at 111 skips. No other circle scores as low."
+      : margin > 0
+        ? "The published circle wins by one. Move the slider one step to the left."
+        : "The rival saves " + (margin === -1 ? "one skip" : "two skips") + " compared with the published circle.";
+};

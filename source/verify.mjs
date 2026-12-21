@@ -61,6 +61,15 @@ try {
     assert.equal(await p.locator("#swap-cost").textContent(), "58");
     await p.locator("#lock").uncheck();
     assert.equal(await p.locator("#swap-cost").textContent(), "41");
+    const weight = p.locator("#weight");
+    await weight.press("ArrowLeft");
+    assert.equal(await p.innerText("#rival"), "111");
+    assert.match(await p.innerText("#winner"), /tie/);
+    await weight.press("Home");
+    assert.equal(await p.innerText("#rival"), "109");
+    await weight.press("End");
+    assert.equal(await p.innerText("#rival"), "112");
+    assert.deepEqual(errors, []);
     await p.close();
     console.log("PASS", width);
   }
