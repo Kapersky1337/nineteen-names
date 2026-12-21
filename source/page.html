@@ -177,6 +177,61 @@
               </p>
             </div>
           </div>
+          <div
+            id="swap"
+            class="mt-12 grid gap-8 border-t border-[#b4aa98] pt-10 lg:grid-cols-2 lg:gap-16"
+          >
+            <div>
+              <p class="font-mono text-xs uppercase tracking-wider text-[#913611]">
+                A test by hand &nbsp; / &nbsp; HT 49a
+              </p>
+              <h3 class="mt-3 font-serif text-[44px] leading-[1.04]">Swap just two names.</h3>
+              <p class="mt-4 max-w-lg leading-relaxed">
+                Keep the two sides of HT 85 in sequence. Swapping 18 and 19 costs one skip on HT
+                9a and saves one on PH(?) 31a. Only HT 49a can break that tie. See what changes if
+                its two labels must be read forward.
+              </p>
+              <div
+                class="mt-5 flex flex-wrap gap-2"
+                role="group"
+                aria-label="Order of the final two labels"
+              >
+                <button id="normal" class="choice min-w-30" aria-pressed="false">
+                  18 then 19
+                </button>
+                <button id="swapped" class="choice min-w-30" aria-pressed="true">
+                  19 then 18
+                </button>
+              </div>
+              <label class="mt-3 inline-flex min-h-11 cursor-pointer items-center gap-3"
+                ><input class="size-5 accent-[#913611]" type="checkbox" id="lock" /> Require HT
+                49a to run forward</label
+              >
+            </div>
+            <div aria-live="polite">
+              <table class="w-full text-left text-[15px] tabular-nums">
+                <caption class="pb-3 text-left font-medium">
+                  Skipped labels by tablet face
+                </caption>
+                <thead>
+                  <tr class="border-y border-[#b4aa98] text-sm">
+                    <th class="py-3 font-medium">Face</th>
+                    <th class="text-right font-medium">Published</th>
+                    <th class="text-right font-medium">Your order</th>
+                  </tr>
+                </thead>
+                <tbody id="checks" class="divide-y divide-[#cdc5b6]"></tbody>
+                <tfoot>
+                  <tr class="border-t border-[#b4aa98]">
+                    <th class="py-4">Total</th>
+                    <td class="text-right font-semibold">41</td>
+                    <td id="swap-cost" class="text-right font-semibold text-[#8d3112]"></td>
+                  </tr>
+                </tfoot>
+              </table>
+              <p id="swap-result" class="min-h-12 text-sm text-[#4c564e]"></p>
+            </div>
+          </div>
         </div>
       </section>
       <section

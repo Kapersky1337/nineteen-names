@@ -52,6 +52,15 @@ try {
     assert.match(await p.locator("#sequence").textContent(), /13 → 16 → 14/);
     assert.deepEqual(errors, []);
     assert.equal(a.length, 0);
+    assert.equal(await p.locator("#swap-cost").textContent(), "41");
+    await p.locator("#lock").check();
+    assert.equal(await p.locator("#swap-cost").textContent(), "58");
+    await p.locator("#normal").click();
+    assert.equal(await p.locator("#swap-cost").textContent(), "41");
+    await p.locator("#swapped").click();
+    assert.equal(await p.locator("#swap-cost").textContent(), "58");
+    await p.locator("#lock").uncheck();
+    assert.equal(await p.locator("#swap-cost").textContent(), "41");
     await p.close();
     console.log("PASS", width);
   }

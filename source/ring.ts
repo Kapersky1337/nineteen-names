@@ -35,15 +35,14 @@ const joined = (at: number, r: number) => point(at, r).join(" ");
 const accent = "#ffbc86",
   off = "#aec5bd",
   deep = "#122e2d";
-function trace(id: string) {
-  const ring = routes[mode];
-  const row = mode === 2 && id === "HT122a" ? [3, 4, 6, 13, 16, 14, 15, 19, 1] : faces[id];
+function trace(id: string, view = mode, ring = routes[view], forceReverse = false) {
+  const row = view === 2 && id === "HT122a" ? [3, 4, 6, 13, 16, 14, 15, 19, 1] : faces[id];
   const indices = row.map((n) => ring.indexOf(n));
   const direction = ["HT13", "HT10a", "HT6b"].includes(id) ? -1 : 1;
   const moves = (d: number) =>
     indices.slice(1).map((to, j) => ((to - indices[j]) * d + size) % size);
   const sum = (v: number[]) => v.reduce((x, y) => x + y, 0);
-  const backward = mode === 3 ? sum(moves(-1)) < sum(moves(1)) : direction < 0;
+  const backward = forceReverse || (view === 3 ? sum(moves(-1)) < sum(moves(1)) : direction < 0);
   const steps = moves(backward ? -1 : 1);
   const loop = row[0] === row.at(-1);
   const skipped = loop ? 0 : sum(steps) - steps.length;
@@ -184,3 +183,52 @@ element("next").addEventListener("click", () => {
   draw();
 });
 draw();
+
+const lock = element<HTMLInputElement>("lock");
+let flip = true;
+function showSwap() {
+  const ring = [...routes[0]];
+  if (flip) [ring[17], ring[18]] = [ring[18], ring[17]];
+  const entries = keys.map((id) => ({
+    id,
+    paper: trace(id, 0).skipped,
+    chosen: trace(id, 0, ring, id === "HT49a" && flip && !lock.checked).skipped,
+  }));
+  const shown = ["HT9a", "PH31a", "HT49a"];
+  const rest = entries.filter((x) => !shown.includes(x.id)).reduce((s, x) => s + x.chosen, 0);
+  const cost = entries.reduce((s, x) => s + x.chosen, 0);
+  const rows = entries
+    .filter((x) => shown.includes(x.id))
+    .sort((a, b) => shown.indexOf(a.id) - shown.indexOf(b.id));
+  rows.push({ id: "Other faces", paper: rest, chosen: rest });
+  element("checks").innerHTML = rows
+    .map(
+      (r) =>
+        '<tr><th scope="row" class="py-3 font-normal">' +
+        readable(r.id) +
+        '</th><td class="text-right">' +
+        r.paper +
+        '</td><td class="text-right font-medium">' +
+        r.chosen +
+        "</td></tr>",
+    )
+    .join("");
+  element("normal").setAttribute("aria-pressed", String(!flip));
+  element("swapped").setAttribute("aria-pressed", String(flip));
+  element("swap-cost").textContent = String(cost);
+  element("swap-result").textContent = !flip
+    ? "Both columns follow the published order."
+    : lock.checked
+      ? "Going forward from 18 to 19 now means passing every other label."
+      : "A tie. HT 49a can go in reverse, so 18 and 19 remain one step apart.";
+}
+element("normal").onclick = () => {
+  flip = false;
+  showSwap();
+};
+element("swapped").onclick = () => {
+  flip = true;
+  showSwap();
+};
+lock.onchange = showSwap;
+showSwap();
